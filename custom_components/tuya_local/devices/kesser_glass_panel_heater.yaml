@@ -7,7 +7,7 @@ products:
 
 entities:
   - entity: climate
-    name: Heating
+    translation_only_key: heater
     dps:
       - id: 1
         type: boolean
@@ -28,8 +28,7 @@ entities:
       - id: 3
         type: integer
         name: current_temperature
-        readonly: true
-        
+
       - id: 4
         type: string
         name: preset_mode
@@ -39,7 +38,7 @@ entities:
           - dps_val: "1"
             value: comfort
           - dps_val: "2"
-            value: anti-frost
+            value: anti_frost
 
   - entity: lock
     translation_key: child_lock
@@ -50,7 +49,7 @@ entities:
         name: lock
 
   - entity: light
-    name: Backlight
+    translation_key: display
     category: config
     dps:
       - id: 10
@@ -58,7 +57,7 @@ entities:
         name: switch
 
   - entity: select
-    name: Countdown timer
+    translation_key: timer
     category: config
     dps:
       - id: 19
